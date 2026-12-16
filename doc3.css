@@ -1,0 +1,33 @@
+ /* h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+p#P1 {
+    font-family: "Playwrite FR Trad", cursive;
+    text-decoration:underline;
+    border-style:double;
+    border-radius:40px;
+    border-top: 2px solid;
+    border-left: 5px dotted;
+    border-right: 10px dashed;
+
+
+
+}
+
+p#P2 {
+    font-family: fantasy;}
+
+p#P3 uniquifier {
+  font-family: "Playwrite FR Trad", cursive ;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+body {
+    background-image:url("kiran.jfif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 95%;
+} */

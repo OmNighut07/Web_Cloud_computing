@@ -1,0 +1,46 @@
+/* /* /* body {
+    background-color: lightblue;
+}
+
+h1#headings {
+    background-color: greenyellow;
+    color: #FF0000;
+}
+
+p#P1 {
+     background-color: hotpink; font-family:monospace;
+}
+p#P2 {
+     background-color: bisque;
+}
+
+.odd{
+    font-size: 20px;
+}
+.even{
+    font-size: 39px;
+} 
+
+div div p {
+    color:aqua; 
+}
+
+div + p {
+    background-color: blue;
+
+}
+/* div div p{
+    background-color: brown;
+} */
+
+/* div #test {
+    color: blue;
+    font-size: 10px;
+    border: 40px;
+    border-color: blueviolet;
+    border-radius: 40px;
+} 
+
+div p:nth-of-type(odd){
+    color: blue;
+} */

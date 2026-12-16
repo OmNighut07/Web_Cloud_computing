@@ -1,0 +1,36 @@
+body{
+    background-color: aquamarine;
+}
+
+h1{
+    font-size: 70px;
+}
+p{
+    font-size: 35px;
+}
+ @media (min-width:300){
+        body{
+            background-color: blue;
+        }
+        p{
+            background-color: brown;
+        }
+}
+
+@media (min-width:600px){
+    body{
+        background-color:green;
+    }
+    h1{
+        font-size: 30px;
+    }
+    p{
+        font-size: 15px;
+    }
+}
+@media (min-width: 900px){
+    body{
+        background-color: cyan;
+    }
+
+} 

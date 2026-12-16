@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    :root {
+        --bg: olive;
+        --primary: beige;
+        --font: 30px;
+    }
+
+    #one {
+
+        background-color: var(--bg);
+        color: var(--primary);
+        font-size: var(--font);
+    }
+
+    #two {
+
+        background-color: var(--bg);
+        color: var(--primary);
+    }
+
+    @media (max-width:300) {
+        :root {
+
+
+            #one {
+
+                --bg: beige;
+                --primary: red;
+                --font: 38px;
+                background-color: var(--bg);
+                color: var(--primary);
+                font-size: var(--font);
+            }
+
+            #two {
+                --primary: maroon;
+                background-color: var(--bg);
+                color: var(--primary);
+            }
+
+        }
+    }
+</style>
+
+<body>
+    <h1>heading</h1>
+    <p>PARA</p>
+    <div id="one">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas pariatur amet dolor cumque quibusdam,
+        molestias facilis. Ea, quidem illo. Omnis iste illum impedit rerum non pariatur reiciendis commodi modi sed!
+    </div>
+    <div id="two">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas pariatur amet dolor cumque quibusdam,
+        molestias facilis. Ea, quidem illo. Omnis iste illum impedit rerum non pariatur reiciendis commodi modi sed!
+    </div>
+
+</body>
+
+</html>
